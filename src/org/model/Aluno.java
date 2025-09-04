@@ -8,7 +8,7 @@ public class Aluno {
     String curso;
 
     public Aluno() {
-        this.nome = "Danillo";
+        this.nome = "Danilo";
         this.idade = 20;
         this.matricula = "0000";
         this.curso = "Eng.Software";
